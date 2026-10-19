@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/skrt-dev/skill-router/internal/index"
+	"github.com/LittlePeter52012/skill-router/internal/index"
 )
 
 // SkillScore tracks how relevant a skill is based on usage analysis.

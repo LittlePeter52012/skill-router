@@ -12,8 +12,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/skrt-dev/skill-router/internal/unicode"
-	"github.com/skrt-dev/skill-router/pkg/frontmatter"
+	"github.com/LittlePeter52012/skill-router/internal/unicode"
+	"github.com/LittlePeter52012/skill-router/pkg/frontmatter"
 )
 
 // Build scans all configured skill directories concurrently and builds

@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/skrt-dev/skill-router/internal/config"
+	"github.com/LittlePeter52012/skill-router/internal/config"
 )
 
 func TestUpdateSourcePullsAndRunsInstallHooks(t *testing.T) {

@@ -23,8 +23,8 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/skrt-dev/skill-router/internal/config"
-	"github.com/skrt-dev/skill-router/internal/credentials"
+	"github.com/LittlePeter52012/skill-router/internal/config"
+	"github.com/LittlePeter52012/skill-router/internal/credentials"
 )
 
 // NeedsTranslation returns true if the query contains non-Latin script

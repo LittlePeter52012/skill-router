@@ -1,7 +1,7 @@
 package provider
 
 import (
-	"github.com/skrt-dev/skill-router/internal/matcher"
+	"github.com/LittlePeter52012/skill-router/internal/matcher"
 )
 
 // LocalProvider is a passthrough provider that returns keyword matching results

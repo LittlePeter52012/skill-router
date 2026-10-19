@@ -4,8 +4,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/skrt-dev/skill-router/internal/config"
-	"github.com/skrt-dev/skill-router/internal/matcher"
+	"github.com/LittlePeter52012/skill-router/internal/config"
+	"github.com/LittlePeter52012/skill-router/internal/matcher"
 )
 
 func TestCosineSimilarity(t *testing.T) {

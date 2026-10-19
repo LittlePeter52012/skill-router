@@ -402,7 +402,7 @@ SKRT is a **CLI tool + Agent Meta-Skill** — it provides both a human CLI inter
 | Channel | Status | Notes |
 |---------|--------|-------|
 | **GitHub** | ✅ Active | Source code, releases, issues |
-| **go install** | ✅ Available | `go install github.com/skrt-dev/skill-router/cmd/skrt@latest` |
+| **go install** | ✅ Available | `go install github.com/LittlePeter52012/skill-router/cmd/skrt@latest` |
 | **Agensi.io** | 🔜 Planned | SKILL.md marketplace (skill zip upload) |
 | **agentskills.io** | 🔜 Planned | Open standard skill directory |
 

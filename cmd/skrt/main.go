@@ -29,14 +29,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/skrt-dev/skill-router/internal/config"
-	"github.com/skrt-dev/skill-router/internal/credentials"
-	"github.com/skrt-dev/skill-router/internal/index"
-	"github.com/skrt-dev/skill-router/internal/matcher"
-	"github.com/skrt-dev/skill-router/internal/provider"
-	"github.com/skrt-dev/skill-router/internal/smartpin"
-	"github.com/skrt-dev/skill-router/internal/translate"
-	"github.com/skrt-dev/skill-router/internal/updater"
+	"github.com/LittlePeter52012/skill-router/internal/config"
+	"github.com/LittlePeter52012/skill-router/internal/credentials"
+	"github.com/LittlePeter52012/skill-router/internal/index"
+	"github.com/LittlePeter52012/skill-router/internal/matcher"
+	"github.com/LittlePeter52012/skill-router/internal/provider"
+	"github.com/LittlePeter52012/skill-router/internal/smartpin"
+	"github.com/LittlePeter52012/skill-router/internal/translate"
+	"github.com/LittlePeter52012/skill-router/internal/updater"
 )
 
 var (

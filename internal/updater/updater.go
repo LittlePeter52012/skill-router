@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/skrt-dev/skill-router/internal/config"
+	"github.com/LittlePeter52012/skill-router/internal/config"
 )
 
 // Result captures the outcome of updating one managed source.

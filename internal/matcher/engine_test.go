@@ -3,8 +3,8 @@ package matcher
 import (
 	"testing"
 
-	"github.com/skrt-dev/skill-router/internal/config"
-	"github.com/skrt-dev/skill-router/internal/index"
+	"github.com/LittlePeter52012/skill-router/internal/config"
+	"github.com/LittlePeter52012/skill-router/internal/index"
 )
 
 func makeTestIndex() *index.Index {

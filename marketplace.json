@@ -4,7 +4,7 @@
   "description": "Blazing-fast CLI + SKILL router for AI agents. Local skill discovery first, optional API reranking.",
   "author": "skrt-dev",
   "license": "MIT",
-  "repository": "https://github.com/skrt-dev/skill-router",
+  "repository": "https://github.com/LittlePeter52012/skill-router",
   "keywords": [
     "skill-router",
     "agent-skills",
@@ -31,7 +31,7 @@
   "install": {
     "requires": ["go>=1.21"],
     "commands": [
-      "git clone https://github.com/skrt-dev/skill-router.git",
+      "git clone https://github.com/LittlePeter52012/skill-router.git",
       "cd skill-router && make install",
       "skrt index"
     ]
