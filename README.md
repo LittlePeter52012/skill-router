@@ -413,6 +413,19 @@ SKRT is a **CLI tool + Agent Meta-Skill** — it provides both a human CLI inter
 - ❌ **Not a LobeHub plugin** — LobeHub uses OpenAPI-spec HTTP plugins for LobeChat.
 - ❌ **Not an IDE extension** — works across all terminal-based agents.
 
+## 🔗 Related Projects
+
+SKRT works with any Skill directories on its own. It pairs with
+[agent-sync](https://github.com/LittlePeter52012/agent-sync), which links one
+private Hub's Skills into each agent's Skill directory (for example
+`~/.agents/skills`); SKRT then indexes those directories and needs no Hub access.
+
+| Repository | Visibility | Role |
+|---|---|---|
+| `skill-router` (this repository) | Public | Indexes Skill directories and routes a request to the best matches |
+| [agent-sync](https://github.com/LittlePeter52012/agent-sync) | Public | Distributes a Hub's Skills, MCP servers, and rules to every agent |
+| Your Hub, e.g. `~/.config/agent-hub` | Private | The Skills, MCP definitions, and rules that agent-sync distributes |
+
 ## License
 
 MIT
