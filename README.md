@@ -424,6 +424,7 @@ private Hub's Skills into each agent's Skill directory (for example
 |---|---|---|
 | `skill-router` (this repository) | Public | Indexes Skill directories and routes a request to the best matches |
 | [agent-sync](https://github.com/LittlePeter52012/agent-sync) | Public | Distributes a Hub's Skills, MCP servers, and rules to every agent |
+| [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | Public | Lease-based cross-agent supervision, turn-completion hooks, and portable review presets |
 | Your Hub, e.g. `~/.config/agent-hub` | Private | The Skills, MCP definitions, and rules that agent-sync distributes |
 
 ## License
