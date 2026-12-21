@@ -1,5 +1,5 @@
 <p align="center">
-  <sub><strong><a href="https://littlepeter52012.github.io/agent-toolkit/">Local-First Agent Toolkit</a></strong> · <a href="https://github.com/LittlePeter52012/agent-sync/tree/main/templates/hub">Agent Hub (template)</a> · <a href="https://github.com/LittlePeter52012/agent-sync">agent-sync</a> · <a href="https://github.com/LittlePeter52012/agent-watchdog">agent-watchdog</a> · <strong>skill-router</strong></sub>
+  <sub><strong><a href="https://agenttools.cc/">Local-First Agent Toolkit</a></strong> · <a href="https://github.com/LittlePeter52012/agent-sync/tree/main/templates/hub">Agent Hub (template)</a> · <a href="https://github.com/LittlePeter52012/agent-sync">agent-sync</a> · <a href="https://github.com/LittlePeter52012/agent-watchdog">agent-watchdog</a> · <strong>skill-router</strong></sub>
 </p>
 
 # ⚡ SKRT — Skill Router for AI Agents
