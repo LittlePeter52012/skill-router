@@ -1,3 +1,7 @@
+<p align="center">
+  <sub><strong>Local-First Agent Toolkit</strong> · <a href="https://github.com/LittlePeter52012/agent-sync/tree/main/templates/hub">Agent Hub (template)</a> · <a href="https://github.com/LittlePeter52012/agent-sync">agent-sync</a> · <a href="https://github.com/LittlePeter52012/agent-watchdog">agent-watchdog</a> · <strong>skill-router</strong></sub>
+</p>
+
 # ⚡ SKRT — Skill Router for AI Agents
 
 **Blazing-fast skill routing engine for AI coding agents.**
@@ -415,17 +419,19 @@ SKRT is a **CLI tool + Agent Meta-Skill** — it provides both a human CLI inter
 
 ## 🔗 Related Projects
 
-SKRT works with any Skill directories on its own. It pairs with
-[agent-sync](https://github.com/LittlePeter52012/agent-sync), which links one
-private Hub's Skills into each agent's Skill directory (for example
-`~/.agents/skills`); SKRT then indexes those directories and needs no Hub access.
+> **Configure once. Work across agents. Stay in control.**  
+> SKRT works with any Skill directories on its own, and pairs seamlessly with the **Local-First Agent Toolkit**: create your private **Agent Hub** via `agent-sync init`, sync Skills across coding agents with [agent-sync](https://github.com/LittlePeter52012/agent-sync), discover them in `<50ms` with **`skill-router`**, and supervise long tasks safely with [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog).
 
-| Repository | Visibility | Role |
+<p align="center">
+  <img alt="Local-First Agent Toolkit: Private Agent Hub, agent-sync, agent-watchdog, and optional skill-router" src="assets/toolkit-series-en.png" width="100%">
+</p>
+
+| Component | Visibility | Role in the series |
 |---|---|---|
-| `skill-router` (this repository) | Public | Indexes Skill directories and routes a request to the best matches |
-| [agent-sync](https://github.com/LittlePeter52012/agent-sync) | Public | Distributes a Hub's Skills, MCP servers, and rules to every agent |
-| [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | Public | Lease-based cross-agent supervision, turn-completion hooks, and portable review presets |
-| Your Hub, e.g. `~/.config/agent-hub` | Private | The Skills, MCP definitions, and rules that agent-sync distributes |
+| [Agent Hub](https://github.com/LittlePeter52012/agent-sync/tree/main/templates/hub) (`~/.config/agent-hub`) | **Private** (on your machine) | **Define:** your Skills allowlist, shared MCP definitions, and rules initialized via `agent-sync init` |
+| [agent-sync](https://github.com/LittlePeter52012/agent-sync) | Open Source | **Sync:** distributes your Hub's Skills, MCP servers, and rules across 8+ coding agents |
+| [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | Open Source | **Watch:** lease-based turn-completion hooks, local disconnect/stall probes, and draft-safe wakeup |
+| **`skill-router`** (this repository) | Open Source · Optional | **Discover:** indexes synced local Skill directories and routes 300+ Skills in `<50ms` |
 
 ## License
 
